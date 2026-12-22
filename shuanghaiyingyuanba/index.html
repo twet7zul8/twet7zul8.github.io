@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双海影院_双海影院在线选座_双海影院最新影讯与影城资讯</title>
+<meta name="description" content="双海影院官方品牌页，提供双海影院在线选座、最新影讯、影片推荐、会员权益与影厅介绍，轻松查询双海影院排片与观影指南。">
+<meta name="keywords" content="双海影院,在线选座,最新影讯,影城资讯,电影排片">
+<link rel="canonical" href="https://www.shuanghai-cinema.example/">
+<meta property="og:title" content="双海影院_双海影院在线选座_双海影院最新影讯与影城资讯">
+<meta property="og:description" content="双海影院品牌官方页面，了解影厅配置、热门影片、会员福利与观影服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "双海影院",
+  "description": "双海影院连锁影城，提供在线选座、最新影讯、杜比全景声影厅与会员观影服务。",
+  "url": "https://www.shuanghai-cinema.example/",
+  "telephone": "400-820-6012",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "海景路 188 号双海广场 4 层",
+    "addressLocality": "青岛市",
+    "addressRegion": "山东省",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-24:00",
+  "priceRange": "¥¥"
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-deep:#0a3559;
+  --accent:#f2a03d;
+  --accent-soft:#ffe9c7;
+  --ink:#1b2430;
+  --ink-soft:#4a5568;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.5rem}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.primary ul{display:flex;gap:1.4rem;align-items:center}
+nav.primary a{
+  font-size:.95rem;color:var(--ink-soft);padding:.35rem 0;position:relative;transition:color .2s;
+}
+nav.primary a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{color:var(--brand)}
+nav.primary a:hover::after,nav.primary a:focus-visible::after{width:100%}
+.toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:2.6rem;height:2.6rem;font-size:1.25rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#0f4c81 0%,#123a63 55%,#1d2b45 100%);
+  color:#fff;position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,160,61,.30),transparent 46%),
+             radial-gradient(circle at 12% 86%,rgba(120,200,255,.18),transparent 42%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(242,160,61,.18);border:1px solid rgba(242,160,61,.5);color:#ffd79a;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:1.1rem;color:#d6e4f2;font-size:1.03rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 22px rgba(242,160,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(242,160,61,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.5rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent);font-weight:800;line-height:1.3}
+.hero-stats small{color:#b9cde0;font-size:.82rem;letter-spacing:.04em}
+
+/* ---------- section shell ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);font-weight:800;color:var(--brand-deep);line-height:1.35}
+.sec-head h2::before{
+  content:"";display:block;width:2.6rem;height:4px;border-radius:4px;background:var(--accent);margin-bottom:.85rem;
+}
+.sec-head p{margin-top:.85rem;color:var(--ink-soft);font-size:.98rem}
+.alt{background:#fff}
+
+/* ---------- filter + cards ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.48rem 1.1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,76,129,.22)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.search-box{margin-left:auto;position:relative}
+.search-box input{
+  width:16rem;max-width:60vw;padding:.55rem 1rem .55rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,76,129,.12)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);color:var(--ink-soft);font-size:1.15rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b8d2ec}
+.card-media{position:relative;overflow:hidden;background:#e8eef5}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(10,53,89,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .66rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand-deep);font-weight:700;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft)}
+.card-meta{display:flex;gap:.9rem;font-size:.8rem;color:#7b8a9c;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.85rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffeef0;border-color:#f0a6b0;color:#c2374f}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a10}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+
+/* ---------- halls ---------- */
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.35rem}
+.hall{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.hall:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.hall h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem}
+.hall p{font-size:.9rem;color:var(--ink-soft)}
+.hall .num{font-family:ui-monospace,Menlo,monospace;font-size:1.5rem;font-weight:700;color:var(--accent);display:block;margin-bottom:.35rem}
+
+/* ---------- steps / timeline ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem;counter-reset:s}
+.step{background:#fff;border-left:4px solid var(--accent);border-radius:10px;padding:1.25rem 1.3rem;box-shadow:0 3px 14px rgba(15,76,129,.06)}
+.step h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.4rem}
+.step h3::before{counter-increment:s;content:counter(s)" · ";color:var(--accent)}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- review ---------- */
+.review-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem}
+.review-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem}
+.avatar{
+  width:2.7rem;height:2.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#2a72b0);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;flex:none;
+}
+.review-head strong{font-size:.95rem;color:var(--brand-deep)}
+.review-head small{display:block;color:#8a97a6;font-size:.78rem}
+.review p{font-size:.92rem;color:var(--ink-soft)}
+.review .stars{color:var(--accent);letter-spacing:.1em;font-size:.9rem}
+
+/* ---------- faq ---------- */
+.faq{display:flex;flex-direction:column;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.25rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f7fc}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#0f4c81,#14385f);color:#fff;border-radius:20px;
+  padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.4rem,3vw,1.95rem);margin-bottom:.8rem;line-height:1.4}
+.cta-band p{color:#cfdecb70;color:#cbdcec;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 12rem;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a9c2d8}
+.cta-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.18)}
+.form-note{font-size:.82rem;color:#9fbcd6;margin-top:.7rem;min-height:1.2rem}
+
+/* ---------- footer ---------- */
+footer.site{background:#0d2237;color:#b6c8da;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;font-weight:700}
+footer li a{font-size:.88rem;line-height:2;color:#b6c8da;transition:color .2s}
+footer li a:hover{color:var(--accent)}
+footer p{font-size:.88rem;color:#9fb3c7}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#7f98ae;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* ---------- toast + top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:#12283c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.3rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+#toTop:focus-visible{outline:3px solid var(--accent)}
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .toggle{display:block}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(15,76,129,.10);display:none;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 0}
+  nav.primary li{width:100%}
+  nav.primary a{display:block;width:100%;padding:.85rem 5vw;font-size:.95rem}
+  nav.primary a::after{display:none}
+  nav.primary a:hover{background:#f2f7fc}
+  .nav-bar{position:relative}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;max-width:100%}
+  .hero-stats{gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .hero{padding:2rem 0}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="双海影院首页"><span class="dot" aria-hidden="true"></span>双海影院</a>
+    <button class="toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">热门影片</a></li>
+        <li><a href="#halls">特色影厅</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#voice">观众口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#ticket">选座购票</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">SHUANGHAI CINEMA</span>
+        <h1 id="heroTitle">双海影院，把一场好电影<em>留在记忆里</em></h1>
+        <p class="lead">双海影院自开工以来，坚持以银幕质量为底线，以观众体验为核心。我们配置杜比全景声影厅、双激光放映与超薄舒适座椅，让每一场观影都值得提前一小时出门。这里既是在线选座的入口，也是了解双海影院最新影讯的第一站。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ticket">立即在线选座 →</a>
+          <a class="btn btn-ghost" href="#films">查看今日影讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><small>在映影片</small></div>
+          <div><strong>12</strong><small>个高规格影厅</small></div>
+          <div><strong>4K</strong><small>激光放映标准</small></div>
+          <div><strong>98%</strong><small>观众推荐度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="双海影院影厅内景，观众在舒适座椅上观看大银幕影片" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="films" class="alt" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="filmsTitle">双海影院热门影片与今日影讯</h2>
+        <p>双海影院每日 17:00 更新次日排片。以下影片按类型筛选，点击卡片上的爱心可以投票想看，点击收藏可加入你的双海影院观影清单，数据仅保存在当前浏览器。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="影片筛选">
+        <button class="chip active" data-filter="all">全部影片</button>
+        <button class="chip" data-filter="action">动作冒险</button>
+        <button class="chip" data-filter="drama">剧情人文</button>
+        <button class="chip" data-filter="anim">动画合家欢</button>
+        <button class="chip" data-filter="doc">纪录与展映</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="filmSearch">搜索双海影院影片</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名或导演" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="filmCards">
+
+        <article class="card" data-cat="action" data-name="深海回声 动作冒险">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="《深海回声》在双海影院激光厅放映的震撼海战画面" width="800" height="500" loading="lazy">
+            <span class="badge">双海影院 IMAX</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>一支深海勘测队在暴雨夜失联，双海影院激光厅以高帧率呈现巨浪与舱内呼吸声，低频段由杜比全景声还原。</p>
+            <div class="card-meta"><span>动作冒险</span><span>138 分钟</span><span>2D/3D</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="42">♡ 想看 <b>42</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-name="长街三日 剧情人文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="双海影院放映厅内《长街三日》人物特写镜头" width="800" height="500" loading="lazy">
+            <span class="badge">双海影院 艺术厅</span>
+          </div>
+          <div class="card-body">
+            <h3>长街三日</h3>
+            <p>以一条老街的三天变化为线索，讲述普通人的聚散。双海影院安排在艺术厅小厅放映，座椅间距更宽，适合安静观看。</p>
+            <div class="card-meta"><span>剧情人文</span><span>112 分钟</span><span>2D</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="66">♡ 想看 <b>66</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anim" data-name="云上小鲸 动画合家欢">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="双海影院合家欢影厅放映动画片《云上小鲸》的明亮画面" width="800" height="500" loading="lazy">
+            <span class="badge">周末亲子场</span>
+          </div>
+          <div class="card-body">
+            <h3>云上小鲸</h3>
+            <p>一只学不会喷水的小鲸鱼，在云层里找到自己的声音。双海影院每周末 10:30 设亲子专场，调低音量并保留廊灯。</p>
+            <div class="card-meta"><span>动画合家欢</span><span>96 分钟</span><span>2D</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">♡ 想看 <b>88</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-name="银幕之外 纪录展映">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80" alt="双海影院展映单元现场，观众在银幕前等待纪录片开场" width="800" height="500" loading="lazy">
+            <span class="badge">双海影院 展映单元</span>
+          </div>
+          <div class="card-body">
+            <h3>银幕之外</h3>
+            <p>记录六位放映员的日常，胶片、氙灯与数字激光的交接被完整拍下。双海影院每月第一个周四安排一次映后交流。</p>
+            <div class="card-meta"><span>纪录展映</span><span>104 分钟</span><span>2D</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="35">♡ 想看 <b>35</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action" data-name="雾港追击 动作冒险">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80" alt="双海影院巨幕厅放映《雾港追击》的动作场面" width="800" height="500" loading="lazy">
+            <span class="badge">双海影院 巨幕厅</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港追击</h3>
+            <p>港区追逐戏全程实拍，双海影院巨幕厅提供 1.9:1 宽银幕版本，动作段落视野更完整，建议选择第 7 至 10 排。</p>
+            <div class="card-meta"><span>动作冒险</span><span>126 分钟</span><span>2D/IMAX</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="57">♡ 想看 <b>57</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-name="冬酿 剧情人文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="双海影院冬季排片《冬酿》的暖色调剧照" width="800" height="500" loading="lazy">
+            <span class="badge">12 月新片</span>
+          </div>
+          <div class="card-body">
+            <h3>冬酿</h3>
+            <p>三代人守着一座老酒坊的故事。双海影院在 12 月安排了四个早场优惠场次，适合工作日前来的观众。</p>
+            <div class="card-meta"><span>剧情人文</span><span>119 分钟</span><span>2D</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="49">♡ 想看 <b>49</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" class="visually-hidden">没有找到匹配的双海影院影片，请更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="hallsTitle">双海影院的影厅配置与差异化体验</h2>
+        <p>不同题材适合不同影厅。双海影院目前开放 12 个影厅，从艺术小厅到全景声巨幕，以下说明帮助你快速判断该把票订在哪里。</p>
+      </div>
+      <div class="halls">
+        <div class="hall">
+          <span class="num">01</span>
+          <h3>激光巨幕厅</h3>
+          <p>银幕宽度 21 米，双激光光源，亮度稳定在 45 尼特以上。动作与科幻片在这里能看清暗部细节，双海影院建议选中间偏后区域。</p>
+        </div>
+        <div class="hall">
+          <span class="num">02</span>
+          <h3>杜比全景声厅</h3>
+          <p>顶置扬声器共 34 只，座椅带低频震动。声音定位清晰，音乐片与悬疑片的层次更容易被听见，是双海影院最常被加场的一类影厅。</p>
+        </div>
+        <div class="hall">
+          <span class="num">03</span>
+          <h3>艺术小厅</h3>
+          <p>仅 68 座，排距加宽 12 厘米，银幕比例更接近 1.85:1。双海影院把文艺片与展映影片优先放进这里，散场后可直接进入讨论区。</p>
+        </div>
+        <div class="hall">
+          <span class="num">04</span>
+          <h3>亲子厅</h3>
+          <p>阶梯坡度平缓，前两排不设座椅，留出儿童活动缓冲带。放映时音量自动下调 3 分贝，双海影院的亲子厅全天保留微弱廊灯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">在双海影院观影的完整流程</h2>
+        <p>从买票到散场，双海影院希望每一步都不需要反复询问。下面四个步骤覆盖了绝大多数观众的实际动线，按顺序走即可顺利入场。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>在线选座</h3>
+          <p>进入双海影院选座页面后，先确认影片版本与影厅名称，再拖动座位图。浅灰为已售，深蓝可选，一次最多选择 6 个座位。</p>
+        </div>
+        <div class="step">
+          <h3>取票入场</h3>
+          <p>双海影院四层检票口旁设有 6 台自助取票机，凭订单二维码在 15 秒内出票。开映前 10 分钟开始检票，迟到观众请在通道耐心等待。</p>
+        </div>
+        <div class="step">
+          <h3>观影体验</h3>
+          <p>厅内禁止外带气味浓烈食物；3D 眼镜在入口处领取，散场时投入回收箱。双海影院提供毛毯租借，冬季可在服务台登记领取。</p>
+        </div>
+        <div class="step">
+          <h3>散场与评价</h3>
+          <p>散场通道分东西两侧，东侧直达停车场。双海影院在出口设有意见箱，也欢迎在下方口碑区留下你的观影感受，我们会定期整理反馈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="voiceTitle">观众怎么评价双海影院</h2>
+        <p>以下评价来自双海影院会员的真实留言整理，涵盖不同影厅与不同场次的观看体验，供首次到店的朋友参考。</p>
+      </div>
+      <div class="review-list">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><strong>林女士</strong><small>双海影院激光巨幕厅 · 11 月场次</small></div>
+          </div>
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>巨幕厅第一排确实离银幕太近，第二场换了第 8 排，画面完整而且不累脖子。双海影院的座椅靠背角度调节范围比预想的大，两个小时下来没有不适。</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><strong>陈先生</strong><small>双海影院杜比全景声厅 · 11 月场次</small></div>
+          </div>
+          <p class="stars" aria-label="四星评价">★★★★☆</p>
+          <p>声音定位很准，雨声从头顶落下来的时候确实会下意识抬头。唯一的小建议是双海影院散场时间比较集中，电梯口会短暂拥挤，出口再分流会更好。</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div><strong>苏同学</strong><small>双海影院艺术小厅 · 展映场次</small></div>
+          </div>
+          <p class="stars" aria-label="五星评价">★★★★★</p>
+          <p>小厅看文艺片的感觉完全不同，观众很少，散场之后还能坐着聊一会儿。双海影院每月一次映后交流我都尽量来，导演问答环节安排得很舒服。</p>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><strong>周爸爸</strong><small>双海影院亲子厅 · 周末场次</small></div>
+          </div>
+          <p class="stars" aria-label="四星评价">★★★★☆</p>
+          <p>带孩子来看动画片，音量确实比普通厅柔和，孩子全程没有被吓到。双海影院亲子厅的前排空地也很实用，中途去洗手间不需要跨过别人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">双海影院常见问答</h2>
+        <p>整理自服务台与线上咨询频次最高的八个问题，点击问题标题展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">双海影院几点开始售票和检票？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>双海影院营业时间为每日 09:00 至 24:00，线上购票全天可操作。检票通常在开映前 15 分钟开始，首场影片的检票口会在 08:40 提前开放，方便早到的观众。末场散场后服务台保留至 24:30，处理遗失物品登记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以退票或改签吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>双海影院支持在开映前 2 小时申请一次改签或退票，手续费按订单规则执行。已取纸质票的场次需到四层服务台办理。会员积分购票的订单，退回积分与原有效期一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">双海影院有停车位吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。地下二层与三层共提供 420 个车位，凭双海影院当日票根可在服务台领取 3 小时免费停车券。周末高峰建议提前 40 分钟到达，东侧出口同样可以直达影城电梯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">会员卡有哪些权益？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>双海影院会员分为银卡与金卡两档。银卡享受周一至周四购票 9 折与生日当月双人同行优惠；金卡额外包含优先选座、免费毛毯租借与每年两张展映场次兑换券。会员积分可累积并兑换爆米花套餐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">3D 眼镜需要自带吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。双海影院在 3D 场次入口处提供免费消毒眼镜，散场时投入回收箱即可。如果习惯佩戴自己的夹片式眼镜，也可以直接带入厅内使用，画面兼容性没有问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何选择最适合的座位？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>双海影院的巨幕厅推荐第 7 至 11 排中间区域，全景声厅推荐第 6 至 9 排，小厅则第 3 至 5 排视野更饱满。亲子厅以第 4 排为分界，带儿童观影的家庭可以选靠通道位置，便于中途离场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以包场或举办活动吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。双海影院艺术小厅与亲子厅支持整场包场，适合企业观影、社团放映与生日场活动。包场需提前 7 天预约并提供影片版本，影城会安排专属引导员与厅外签到区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">影院内是否有无障碍设施？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>双海影院每个影厅均设有两个轮椅席位，位于后排出入口旁，可通过无障碍通道直达。电梯设有语音播报与低位按钮，服务台可提供助听设备。需要协助的观众可提前致电预约引导服务。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ticket" aria-labelledby="ticketTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ticketTitle">订阅双海影院排片提醒</h2>
+          <p>留下常用邮箱，双海影院将每周四晚推送下周排片、早场优惠与展映活动信息。你随时可以在邮件底部一键退订，我们不会出售任何联系方式。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label class="visually-hidden" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" name="email" placeholder="请输入常用邮箱" autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>双海影院</h4>
+        <p>双海影院是面向城市观众的连锁影城品牌，主营激光巨幕、杜比全景声、艺术小厅与亲子厅四类影厅，提供在线选座、会员权益与展映活动服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">热门影片</a></li>
+          <li><a href="#halls">特色影厅</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影城信息</h4>
+        <ul>
+          <li><a href="#ticket">在线选座</a></li>
+          <li><a href="#voice">观众口碑</a></li>
+          <li><a href="#halls">包场预约</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>地址：海景路 188 号双海广场 4 层<br>电话：400-820-6012<br>营业：每日 09:00–24:00</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 双海影院 版权所有</span>
+      <span>双海影院 · 让每一场观影值得提前一小时出门</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),nav=document.getElementById('primaryNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.textContent='☰';
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 影片筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#filmCards .card');
+  var search=document.getElementById('filmSearch');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var kwOk=kw===''||card.dataset.name.toLowerCase().indexOf(kw)>-1||card.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var noRes=document.getElementById('noResult');
+    if(visible===0){noRes.classList.remove('visually-hidden');}
+    else{noRes.classList.add('visually-hidden');}
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      var b=btn.querySelector('b');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent=base;
+        btn.innerHTML='♡ 想看 <b>'+base+'</b>';
+        btn.dataset.count=base;
+      }else{
+        btn.classList.add('liked');
+        b.textContent=base+1;
+        btn.innerHTML='♥ 已想看 <b>'+(base+1)+'</b>';
+        btn.dataset.count=base+1;
+        showToast('已加入双海影院想看列表');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到双海影院观影清单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单前端校验 */
+  var form=document.getElementById('subForm'),note=document.getElementById('formNote'),email=document.getElementById('emailInput');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!v){note.textContent='请填写邮箱地址后再提交。';note.style.color='#ffb3ae';return;}
+    if(!re.test(v)){note.textContent='邮箱格式不正确，请检查后重试。';note.style.color='#ffb3ae';return;}
+    note.textContent='订阅成功，双海影院排片提醒将发送至 '+v;
+    note.style.color='#9fe0b6';
+    email.value='';
+    showToast('订阅成功，感谢关注双海影院');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>560){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
